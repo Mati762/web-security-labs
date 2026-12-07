@@ -1,3 +1,4 @@
+# Write-up: Outdated Allowlist (OWASP Juice Shop ⭐)
 - **Platforma:** OWASP Juice Shop (Docker localhost)
 - **Kategoria:** Unvalidated Redirects
 - **CWE:** CWE-601 (URL Redirection to Untrusted Site)
